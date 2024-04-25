@@ -36,12 +36,12 @@ need image of PCB here
 need image of soldered connections here
 
 (Add 3d print files and show 3d printed case here)
-
-
-Bottom Piece of Case
-![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c0ba05b3-926b-4418-aa22-761777aa758d)
+Bottom of Case            |  Top of Case
+:-------------------------:|:-------------------------:
+![](https://github.com/kmatelski3/Final-Project/assets/129022047/f2970b4a-d383-4161-84f8-edebd8c30808) |  ![](https://github.com/kmatelski3/Final-Project/assets/129022047/94e5cd86-0291-45dd-a649-f1b03590ba72)
 
 Has 4 screw holes for assembly with PCB and top part of case.
+
 
 
 
