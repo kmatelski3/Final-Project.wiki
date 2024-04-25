@@ -4,8 +4,11 @@
 **Georgia Institute of Technology ECE 4180 Final Project**
 
 Device video demonstration: 
+![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
 
-![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b | width = "100")(https://www.youtube.com/shorts/aGuPGBjGlTg)
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b | width = "100")
+
+(https://www.youtube.com/shorts/aGuPGBjGlTg)
 
 ## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
