@@ -37,14 +37,18 @@ Final PCB Design
 
 PCB Requires 8x 330 Ohm resistors - the placements for the resistors are marked on the PCB by R1-R8. These resistors connect to the LEDs on each of the 6 buttons and the 2 status LEDs on the ethernet port. The ethernet breakout board is situated at the bottom of the board, and is held in place by two screws. The MBED goes at the top of the board, with the USB connection facing outwards.
 
-Bottom of Case            |  Top of Case
+Bottom Housing          |  Top Housing
 :-------------------------:|:-------------------------:
 ![](https://github.com/kmatelski3/Final-Project/assets/129022047/f2970b4a-d383-4161-84f8-edebd8c30808) |  ![](https://github.com/kmatelski3/Final-Project/assets/129022047/94e5cd86-0291-45dd-a649-f1b03590ba72)
 
-Has 4 screw holes for assembly with PCB and top part of case.
+Bottom Housing: 
+* Indent for PCB to rest in. 
+* 4 Screw holes, which line up with holes in the PCB. 
 
-
-
+Top Housing:
+* Hole at the back for MBED Mini-B USB connection. 
+* Hole in the front for ethernet connection. 
+* 6x Button holes for each metal pushbutton.
 
 ![IMG_5246](https://github.com/kmatelski3/Final-Project/assets/129022047/5437334d-cc0a-4f8a-9fad-f76b414a4474)
 
