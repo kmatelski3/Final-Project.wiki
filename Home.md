@@ -10,6 +10,7 @@ Device video demonstration: (insert link)
 
 ## Parts List
 * Mbed ArtNet Controller PCB: [KiCad Files available for download](https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip "download")
+[Download Minion](https://octodex.github.com/images/minion.png "download")
 * MBED LPC1768: https://www.sparkfun.com/products/9564
 * Ethernet Breakout Board: https://www.sparkfun.com/products/13021
 * 6x whatever buttons: (insert link)
