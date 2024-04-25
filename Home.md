@@ -6,6 +6,7 @@
 Device video demonstration: 
 
 https://github.com/kmatelski3/Final-Project/assets/129022047/c726edca-32e9-4f34-a995-5e37d12c1b41
+
 https://www.youtube.com/shorts/aGuPGBjGlTg
 
 ## Project Inspiration
