@@ -18,7 +18,7 @@ Device video demonstration: (insert link)
 
 Schematic
 
-![image](https://github.com/kmatelski3/Final-Project/assets/129022047/7b34d67d-82a9-465c-8a4b-9b1cd8bb6e9e)
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac)
 
 need image of PCB here 
 
