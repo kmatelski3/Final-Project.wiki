@@ -5,8 +5,32 @@
 
 Device video demonstration: (insert link)
 
+## Project Inspiration
+-- William write about work, looking for something, high costs blah blah blah, why not make one ourselves
 
-## Schematic:
+## Parts List
+* Mbed ArtNet Controller PCB: [KiCad Files available for download](https://octodex.github.com/images/minion.png)
+* MBED LPC1768: https://www.sparkfun.com/products/9564
+* Ethernet Breakout Board: https://www.sparkfun.com/products/13021
+* 6x whatever buttons: (insert link)
+  
+## Schematic and Assembly
+
+Schematic
 
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/7b34d67d-82a9-465c-8a4b-9b1cd8bb6e9e)
+
+need image of PCB here 
+
+need image of soldered connections here
+
+(Add 3d print files and show 3d printed case here)
+
+
+
+## Code
+
+### Mbed Code (C++)
+
+### Application Code (C#)
 
