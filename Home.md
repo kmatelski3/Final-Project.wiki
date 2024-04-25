@@ -33,6 +33,7 @@ need image of soldered connections here
 
 (Add 3d print files and show 3d printed case here)
 
+![image](https://github.com/kmatelski3/Final-Project/assets/95204147/42713275-43e6-4a5d-bf78-72c2df867bfb)
 
 
 ## Code
