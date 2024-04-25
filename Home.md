@@ -62,4 +62,28 @@ All code used is provided in the repository. To run the C++ code on the MBED, im
 
 ### Mbed Interfacing
 
+'''
+int main() {
+    Thread temp(PULSE_LEDS, NULL);
+    for (int i = 0; i < NUM_BUTTONS; ++i) {
+        buttons[i].mode(PullUp);
+    }
+    net.init("2.0.0.1", "255.255.255.255", "0.0.0.0");
+    net.connect();
+    sock.init();
+    sock.set_broadcasting();
+    temp.terminate();
+    for (int i = 0; i < NUM_BUTTONS; ++i) {
+        *presets[i]->led = 0.0f;
+    }
+    green = 1;
+
+    Thread t1(sendArtDmx, NULL);
+    Thread t2(checkForReset, NULL);
+
+    while(1) {
+    fetchButtons();
+    return 1;
+}
+
 ### Windows Application
