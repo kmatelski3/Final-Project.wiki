@@ -58,7 +58,7 @@ Top Housing:
 
 ## Source Code
 
-All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Make sure to include all of the libraries.
+All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Be sure to include all of the libraries used.
 
 ### Mbed Interfacing
 
