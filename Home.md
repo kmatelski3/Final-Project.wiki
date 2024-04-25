@@ -62,7 +62,7 @@ All code used is provided in the repository. To run the C++ code on the MBED, im
 
 ### Mbed Interfacing
 
-'''
+```
 int main() {
     Thread temp(PULSE_LEDS, NULL);
     for (int i = 0; i < NUM_BUTTONS; ++i) {
@@ -85,5 +85,6 @@ int main() {
     fetchButtons();
     return 1;
 }
+```
 
 ### Windows Application
