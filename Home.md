@@ -27,11 +27,11 @@ Components for Case
   
 ## Schematic and Assembly
 
-Schematic
+### Schematic
 
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac)
 
-Final PCB Design
+### Final PCB Design
 
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb" width="500">
 
@@ -50,13 +50,15 @@ Top Housing:
 * Hole in the front for ethernet connection. 
 * 6x Button holes for each metal pushbutton.
 
-Fully Assembled Controller
+### Fully Assembled Controller
 
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/5437334d-cc0a-4f8a-9fad-f76b414a4474)" width="500">
 
 
 
-## Code
+## Source Code
+
+All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Make sure to include all of the libraries.
 
 ### Mbed Interfacing
 
