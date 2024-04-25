@@ -5,7 +5,7 @@
 
 Device video demonstration: 
 
-<iframe width="319" height="567" src="https://www.youtube.com/embed/aGuPGBjGlTg" title="April 25, 2024" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b)(https://www.youtube.com/shorts/aGuPGBjGlTg)
 
 ## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
