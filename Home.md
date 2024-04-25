@@ -3,9 +3,13 @@
 
 **Georgia Institute of Technology ECE 4180 Final Project**
 
-Device video demonstration: [(insert link)](https://youtube.com/shorts/aGuPGBjGlTg?si=R4rZzQyDeyCwBu8f)
+Device video demonstration: 
 
-## Project Inspiration
+ <iframe width="560" height="315" 
+src="https://www.youtube.com/embed/MUQfKFzIOeU"  
+frameborder="0"  
+allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"  
+allowfullscreen></iframe> ## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
 
 ## Parts List
