@@ -18,7 +18,7 @@ Required Electronics
 
 Components for Case
 * Case: (download link for 3D print files)
-* 4 Screws
+* 6 M3x20 Screws
 
   
 ## Schematic and Assembly
