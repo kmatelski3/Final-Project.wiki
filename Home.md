@@ -5,7 +5,7 @@
 
 Device video demonstration: 
 
-![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b)(https://www.youtube.com/shorts/aGuPGBjGlTg)
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b | width = "100")(https://www.youtube.com/shorts/aGuPGBjGlTg)
 
 ## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
