@@ -21,7 +21,7 @@ Required Electronics
 * 0805 Resistors (330 ohm): https://www.digikey.com/en/products/detail/bourns-inc/CR0805-JW-331ELF/3741034
 
 Components for Case
-* Case: [Top housing download](https://github.com/kmatelski3/Final-Project/blob/main/4180%20Top%20Piece.stl) [Bottom housing download](https://github.com/kmatelski3/Final-Project/blob/main/4180%20Bottom%20Piece.stl)
+* Case: [Top housing](https://github.com/kmatelski3/Final-Project/blob/main/4180%20Top%20Piece.stl) & [Bottom housing](https://github.com/kmatelski3/Final-Project/blob/main/4180%20Bottom%20Piece.stl)
 * 6x M3 20mm Screws: https://www.homedepot.com/p/Everbilt-M3-0-5x20mm-Stainless-Steel-Pan-Head-Phillips-Drive-Machine-Screw-2-Pieces-863258/323370320
 
   
