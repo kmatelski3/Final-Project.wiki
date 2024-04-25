@@ -4,9 +4,8 @@
 **Georgia Institute of Technology ECE 4180 Final Project**
 
 Device video demonstration: 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
 
-![image](https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b | width = "100")
+<img src="https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b" width="200">
 
 (https://www.youtube.com/shorts/aGuPGBjGlTg)
 
@@ -39,6 +38,8 @@ need image of soldered connections here
 (Add 3d print files and show 3d printed case here)
 
 ![image](https://github.com/kmatelski3/Final-Project/assets/95204147/42713275-43e6-4a5d-bf78-72c2df867bfb)
+
+![IMG_5245](https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb)
 
 
 ## Code
