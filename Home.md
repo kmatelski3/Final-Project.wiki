@@ -18,7 +18,7 @@ Required Electronics
 
 Components for Case
 * Case: (download link for 3D print files)
-* 6 M3x20 Screws: https://www.homedepot.com/p/Everbilt-M3-0-5x20mm-Stainless-Steel-Pan-Head-Phillips-Drive-Machine-Screw-2-Pieces-863258/323370320
+* 6x M3x20 Screws: https://www.homedepot.com/p/Everbilt-M3-0-5x20mm-Stainless-Steel-Pan-Head-Phillips-Drive-Machine-Screw-2-Pieces-863258/323370320
 
   
 ## Schematic and Assembly
