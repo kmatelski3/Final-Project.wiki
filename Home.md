@@ -1,4 +1,4 @@
-# ECE 4180 Final Project
+# Mbed ArtNet Controller
 **By Keenan Matelski and William Vaught**
 
 **Georgia Institute of Technology ECE 4180 Final Project**
@@ -13,7 +13,8 @@ Required Electronics
 * Mbed ArtNet Controller PCB: [KiCad Files available for download](https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
 * MBED LPC1768: https://www.sparkfun.com/products/9564
 * Ethernet Breakout Board: https://www.sparkfun.com/products/13021
-* 6x whatever buttons: (insert link)
+* 6x Buttons: https://www.sparkfun.com/products/11967
+* 0805 Resistors (330 ohm): https://www.digikey.com/en/products/detail/bourns-inc/CR0805-JW-331ELF/3741034
 
 Components for Case
 * Case: (download link for 3D print files)
