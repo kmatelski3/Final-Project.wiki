@@ -51,7 +51,8 @@ Top Housing:
 * 6x Button holes for each metal pushbutton.
 
 Fully Assembled Controller
-![IMG_5246](https://github.com/kmatelski3/Final-Project/assets/129022047/5437334d-cc0a-4f8a-9fad-f76b414a4474)
+
+<img src="https://github.com/kmatelski3/Final-Project/assets/129022047/5437334d-cc0a-4f8a-9fad-f76b414a4474)" width="500">
 
 
 
