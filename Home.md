@@ -7,7 +7,7 @@ Device video demonstration:
 
 https://github.com/kmatelski3/Final-Project/assets/129022047/5dce3ddc-79a0-4d1a-89b1-eba7163065f8
 
-https://www.youtube.com/shorts/aGuPGBjGlTg
+YouTube link: https://www.youtube.com/shorts/aGuPGBjGlTg
 
 ## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
