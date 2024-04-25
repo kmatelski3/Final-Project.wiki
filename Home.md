@@ -9,10 +9,16 @@ Device video demonstration: (insert link)
 -- William write about theater, high costs blah blah blah, why not make one ourselves
 
 ## Parts List
+Required Electronics
 * Mbed ArtNet Controller PCB: [KiCad Files available for download](https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
 * MBED LPC1768: https://www.sparkfun.com/products/9564
 * Ethernet Breakout Board: https://www.sparkfun.com/products/13021
 * 6x whatever buttons: (insert link)
+
+Components for Case
+* Case: (download link for 3D print files)
+* 4 Screws
+
   
 ## Schematic and Assembly
 
