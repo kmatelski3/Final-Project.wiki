@@ -4,10 +4,10 @@
 **Georgia Institute of Technology ECE 4180 Final Project**
 
 Device video demonstration: 
-[![Demo CountPages alpha](https://share.gifyoutube.com/KzB6Gb.gif)](https://www.youtube.com/watch?v=ek1j272iAmc)
 
+![hippo](https://github.com/kmatelski3/Final-Project/assets/129022047/c64a0d7b-a43f-4064-b5ac-b72fe8139834)
 
-[![Demo CountPages alpha](https://share.gifyoutube.com/KzB6Gb.gif)](https://www.youtube.com/watch?v=ek1j272iAmc)
+<video src="https://user-images.githubusercontent.com/126239/151336683-4f0c423a-7bd5-4580-888b-4c08fdfdd4e9.mp4"></video>
 
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b" width="200">
 
