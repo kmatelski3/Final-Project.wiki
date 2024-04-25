@@ -5,6 +5,9 @@
 
 Device video demonstration: 
 
+https://github.com/kmatelski3/Final-Project/assets/129022047/c726edca-32e9-4f34-a995-5e37d12c1b41
+
+
 ![hippo](https://s5.ezgif.com/tmp/ezgif-5-30dd201ad7.gif)
 
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/c5ce4e47-b76c-4fc1-81d4-3574b3dfe10b" width="200">
