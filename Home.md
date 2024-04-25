@@ -35,7 +35,7 @@ Final PCB Design
 
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb" width="500">
 
-PCB Requires 8 330 Ohm resistors. Marked on the PCB by R1-R8, for the 6 Button LEDs, and the 2 status LEDs on the ethernet port.
+PCB Requires 8 330 Ohm resistors. Marked on the PCB by R1-R8, for the 6 Button LEDs, and the 2 status LEDs on the ethernet port. The ethernet breakout board is situated at the bottom of the board, and is held in place by two screws. The MBED goes at the top of the board, with the USB connection facing outwards.
 
 Bottom of Case            |  Top of Case
 :-------------------------:|:-------------------------:
