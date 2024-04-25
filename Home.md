@@ -9,7 +9,7 @@ Device video demonstration: (insert link)
 -- William write about work, looking for something, high costs blah blah blah, why not make one ourselves
 
 ## Parts List
-* Mbed ArtNet Controller PCB: [KiCad Files available for download](https://downgit.github.io/#/home?url=https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
+* Mbed ArtNet Controller PCB: [KiCad Files available for download](github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
 * MBED LPC1768: https://www.sparkfun.com/products/9564
 * Ethernet Breakout Board: https://www.sparkfun.com/products/13021
 * 6x whatever buttons: (insert link)
