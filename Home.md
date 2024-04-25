@@ -10,7 +10,7 @@ https://github.com/kmatelski3/Final-Project/assets/129022047/5dce3ddc-79a0-4d1a-
 YouTube link: https://www.youtube.com/shorts/aGuPGBjGlTg
 
 ## Project Inspiration
--- William write about theater, high costs blah blah blah, why not make one ourselves
+Traditional LED Lighting Instruments are controlled with DMX serial communication; however, this is limited to 512 bytes of data per serial port. Art-Net is a newer standard that allows for up to ~40,000 DMX Universes (512 bytes) of control via UDP packets over an intranet. Previous Mbed development led to Art-Net to DMX adapters; however, there was no way to send Art-Net data on a network. Additionally, Art-Net control is relatively new compared to DMX so most commercial hardware for lighting control presets only work over a DMX line and cost hundreds of dollars. This led us to develop an Mbed Art-Net Controller with 6 programmable presets with a price point under $100. 
 
 ## Parts List
 Required Electronics
