@@ -5,11 +5,9 @@
 
 Device video demonstration: 
 
- <iframe width="560" height="315" 
-src="https://www.youtube.com/embed/MUQfKFzIOeU"  
-frameborder="0"  
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"  
-allowfullscreen></iframe> ## Project Inspiration
+<iframe width="319" height="567" src="https://www.youtube.com/embed/aGuPGBjGlTg" title="April 25, 2024" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
 
 ## Parts List
