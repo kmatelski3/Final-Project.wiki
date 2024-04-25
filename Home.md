@@ -52,7 +52,6 @@ Has 4 screw holes for assembly with PCB and top part of case.
 
 ## Code
 
-### Mbed Code (C++)
+### Mbed Interfacing
 
-### Application Code (C#)
-
+### Windows Application
