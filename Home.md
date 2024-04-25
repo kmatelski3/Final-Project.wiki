@@ -6,7 +6,7 @@
 Device video demonstration: (insert link)
 
 ## Project Inspiration
--- William write about work, looking for something, high costs blah blah blah, why not make one ourselves
+-- William write about theater, high costs blah blah blah, why not make one ourselves
 
 ## Parts List
 * Mbed ArtNet Controller PCB: [KiCad Files available for download](https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
