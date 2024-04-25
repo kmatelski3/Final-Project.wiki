@@ -29,6 +29,7 @@ Components for Case
 
 Schematic
 
+<img src="https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac" width="250">
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac)
 
 Final PCB Design
