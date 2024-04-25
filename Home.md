@@ -29,14 +29,14 @@ Components for Case
 
 Schematic
 
-<img src="https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac" width="250">
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac)
 
 Final PCB Design
 
-![IMG_5245](https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb)
+<img src="https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb" width="500">
 
-(Add 3d print files and show 3d printed case here)
+PCB Requires 8 330 Ohm resistors. Marked on the PCB by R1-R8, for the 6 Button LEDs, and the 2 status LEDs on the ethernet port.
+
 Bottom of Case            |  Top of Case
 :-------------------------:|:-------------------------:
 ![](https://github.com/kmatelski3/Final-Project/assets/129022047/f2970b4a-d383-4161-84f8-edebd8c30808) |  ![](https://github.com/kmatelski3/Final-Project/assets/129022047/94e5cd86-0291-45dd-a649-f1b03590ba72)
