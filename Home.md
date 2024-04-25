@@ -31,9 +31,9 @@ Schematic
 
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac)
 
-need image of PCB here 
+Final PCB Design
 
-need image of soldered connections here
+![IMG_5245](https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb)
 
 (Add 3d print files and show 3d printed case here)
 Bottom of Case            |  Top of Case
@@ -44,8 +44,6 @@ Has 4 screw holes for assembly with PCB and top part of case.
 
 
 
-
-![IMG_5245](https://github.com/kmatelski3/Final-Project/assets/129022047/67a28df4-05f5-40d9-bd91-c8bffa7a9afb)
 
 ![IMG_5246](https://github.com/kmatelski3/Final-Project/assets/129022047/5437334d-cc0a-4f8a-9fad-f76b414a4474)
 
