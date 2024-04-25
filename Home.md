@@ -3,7 +3,7 @@
 
 **Georgia Institute of Technology ECE 4180 Final Project**
 
-Device video demonstration: (insert link)
+Device video demonstration: [(insert link)](https://youtube.com/shorts/aGuPGBjGlTg?si=R4rZzQyDeyCwBu8f)
 
 ## Project Inspiration
 -- William write about theater, high costs blah blah blah, why not make one ourselves
@@ -18,7 +18,7 @@ Required Electronics
 
 Components for Case
 * Case: (download link for 3D print files)
-* 6x M3x20 Screws: https://www.homedepot.com/p/Everbilt-M3-0-5x20mm-Stainless-Steel-Pan-Head-Phillips-Drive-Machine-Screw-2-Pieces-863258/323370320
+* 6x M3 20mm Screws: https://www.homedepot.com/p/Everbilt-M3-0-5x20mm-Stainless-Steel-Pan-Head-Phillips-Drive-Machine-Screw-2-Pieces-863258/323370320
 
   
 ## Schematic and Assembly
