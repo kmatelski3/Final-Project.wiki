@@ -62,6 +62,8 @@ All code used is provided in the repository. To run the C++ code on the MBED, im
 
 ### Mbed Interfacing
 
+'''
 https://github.com/kmatelski3/Final-Project/blob/35eb54f132bb556ebe5adaed5d4d16638a08f199/ArtNet%20MBed.cpp#L1-L169
+'''
 
 ### Windows Application
