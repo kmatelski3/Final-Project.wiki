@@ -89,14 +89,16 @@ Endpoint broadcast;
 Serial pc(USBTX, USBRX);
 DigitalOut green(p28), yellow(p27);
 LocalFileSystem local("local");
-char readFile[16] = {'/', 'l', 'o', 'c', 'a', 'l', '/', 'a', 'r', 't', '0', '.', 't', 'x', 't', 0x00}; //file name (Changes number char after art to change file being accessed
+//file name (Changes number char after art to change file being accessed)
+char readFile[16] = {'/', 'l', 'o', 'c', 'a', 'l', '/', 'a', 'r', 't', '0', '.', 't', 'x', 't', 0x00}; 
 char outputBuffer[530];
+//6 Push buttons for 6 presets
 DigitalIn buttons[NUM_BUTTONS] = {DigitalIn(p20), DigitalIn(p19), DigitalIn(p18), DigitalIn(p17), DigitalIn(p16), DigitalIn(p15)};
 bool prevState[NUM_BUTTONS] = {true, true, true, true, true, true};
 bool currState[NUM_BUTTONS] = {true, true, true, true, true, true};
 Mutex FileIO;
 
-Preset createPreset(PwmOut* led, char number) {
+Preset createPreset(PwmOut* led, char number) { //initialize preset
     Preset newPreset;
     newPreset.led = led;
     newPreset.sending = false;
@@ -118,8 +120,9 @@ void handleInput(Preset* preset) {
 }
 
 
-
+//assign LEDs
 PwmOut led1(p21), led2(p22), led3(p23), led4(p24), led5(p25), led6(p26);
+//create our 6 presets
 Preset preset1 = createPreset(&led1, '1');
 Preset preset2 = createPreset(&led2, '2');
 Preset preset3 = createPreset(&led3, '3');
@@ -173,7 +176,7 @@ void sendArtDmx(void const *args) { //reads from file specified by outputFile an
     }
 }
 
-void checkForReset(void const * args) { //simply checks if receiving the string reset, and if so soft resets the MBED
+void checkForReset(void const * args) { //simply checks if receiving the string "Reset", and if so soft resets the MBED
     while(1) {
     if (pc.readable()) {
         if (pc.getc() == 'R') {
