@@ -245,3 +245,11 @@ The following image is a screenshot of the windows application used to modify th
 
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/25bf14ab-89ca-4bc0-b0fd-edb742ebcb8b)
 
+The application allows you to choose any of the 6 presets, which are mapped to the 6 buttons on the device as follows:
+
+<img src="https://github.com/kmatelski3/Final-Project/assets/129022047/606efc72-2c61-4dd0-95f0-8696690d6296" width="500">
+
+
+
+
+
