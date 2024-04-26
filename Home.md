@@ -231,6 +231,6 @@ int main() {
     return 1;
 }
 }
-```cpp
+```c++
 
 ### Windows Application
