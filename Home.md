@@ -1,4 +1,4 @@
-# Mbed ArtNet Controller
+# Mbed Art-Net Controller
 **By Keenan Matelski and William Vaught**
 
 **Georgia Institute of Technology ECE 4180 Final Project**
@@ -14,7 +14,7 @@ Traditional LED Lighting Instruments are controlled with DMX serial communicatio
 
 ## Parts List
 Required Electronics
-* Mbed ArtNet Controller PCB: [KiCad Files available for download](https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
+* Mbed Art-Net Controller PCB: [KiCad Files available for download](https://github.com/kmatelski3/Final-Project/blob/main/MbedArtNetController_KiCad.zip)
 * MBED LPC1768: https://www.sparkfun.com/products/9564
 * Ethernet Breakout Board: https://www.sparkfun.com/products/13021
 * 6x Buttons: https://www.sparkfun.com/products/11967
