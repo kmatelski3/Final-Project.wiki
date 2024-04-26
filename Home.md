@@ -241,4 +241,7 @@ The source code for the windows application can be found [here](https://github.c
 
 The windows application is in C# and was made in visual studio. It is comprised of multiple files, which are too long to be shown here. 
 
-The following image is a screenshot of the windows application used to modify the values in the presets and add/delete universes from them.
+The following image is a screenshot of the windows application used to modify the values in the presets and add/delete universes from them:
+
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/25bf14ab-89ca-4bc0-b0fd-edb742ebcb8b)
+
