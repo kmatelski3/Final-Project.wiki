@@ -27,6 +27,10 @@ Components for Case
   
 ## Schematic and Assembly
 
+### Block Diagram
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/dc97f3b9-8e57-4569-8dc5-38f58b5e6e10)
+
+
 ### Schematic
 
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/b7a599ae-05fa-40fd-b711-e83c672556ac)
