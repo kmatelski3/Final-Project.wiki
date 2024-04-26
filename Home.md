@@ -241,6 +241,34 @@ int main() {
 ```
 The presets are stored in files on the Mbed, each containing UDP packets that are sent over an intranet to control the lighting instrument.
 
+UDP packets are 530 bytes - 512 bytes of data with an 18 byte packet header. The packet header contains the following information:
+
+```
+// char header[530];
+// header[0] = 'A';
+// header[1] = 'r';
+// header[2] = 't';
+// header[3] = '-';
+// header[4] = 'N';
+// header[5] = 'e';
+// header[6] = 't';
+// header[7] = 0x00;
+// header[8] = 0x00;//LSB of OpCode
+// header[9] = 0x50;//MSB of OpCode
+// header[10] = 0x00;//MSB of Protocol
+// header[11] = 0x0E;//LSB of Protocol
+// header[12] = 0x00;//Sequencing Disabled
+// header[13] = 0x00;//Physical Input Port
+// header[14] = 0x00;//LSB of Universe
+// header[15] = 0x00;//MSB of Universe
+// header[16] = 0x02;//MSB of Channel Count
+// header[17] = 0x00;//LSB of Channel Count
+```
+
+Example of packet captured in wireshark:
+![image](https://github.com/kmatelski3/Final-Project/assets/129022047/113ce19a-7ba1-4536-b528-8e862a36cd5c)
+
+
 ## Windows Application
 
 The windows application is in C# and was made in visual studio. It is comprised of multiple files, which are too long to be shown here. 
