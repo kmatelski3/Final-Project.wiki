@@ -241,7 +241,7 @@ int main() {
 ```
 The presets are stored in files on the Mbed, each containing UDP packets that are sent over an intranet to control the lighting instrument.
 
-UDP packets are 530 bytes - 512 bytes of data with an 18 byte packet header. The packet header contains the following information:
+The UDP packets are 530 bytes - 512 bytes of data with an 18 byte packet header. The packet header contains the following information:
 
 ```
 // char header[530];
