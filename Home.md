@@ -249,6 +249,8 @@ The application allows you to choose any of the 6 presets, which are mapped to t
 
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/606efc72-2c61-4dd0-95f0-8696690d6296" width="350">
 
+There are 32 buttons in a row which correspond to the universes. The user can click on each button to edit and enable/disable each universe at will. 
+
 The Read button is used to load the current preset that is stored on the Mbed and the write button is used to change the preset that is stored on the Mbed. In case the user would like to write the array, or very similar arrays to achieve similar lighting effects to multiple presets, the read and write buttons come in handy, which was a feature that was added during development to smooth out the user experience.
 
 There are two other buttons for the presets, Remove Universe from Presets, and RESET ALL PRESETS, which both do exactly what they say. There is also the ability to change the Mbed Drive letter so that the files can be written and read from in order to achieve proper functionality, as well as the Mbed COM port for serial communication.
