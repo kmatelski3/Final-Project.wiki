@@ -55,9 +55,12 @@ Top Housing:
 <img src="https://github.com/kmatelski3/Final-Project/assets/129022047/5437334d-cc0a-4f8a-9fad-f76b414a4474)" width="500">
 
 
-All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Be sure to include all of the libraries used.
+
 
 ## Mbed Source Code
+
+All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Be sure to include all of the libraries used.
+
 ```c++
 /* mbed Microcontroller Library
  * Copyright (c) 2019 ARM Limited
