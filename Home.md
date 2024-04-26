@@ -57,7 +57,7 @@ Top Housing:
 
 All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Be sure to include all of the libraries used.
 
-### Mbed Source Code
+## Mbed Source Code
 ```c++
 /* mbed Microcontroller Library
  * Copyright (c) 2019 ARM Limited
@@ -233,7 +233,7 @@ int main() {
 }
 ```
 
-### Windows Application
+## Windows Application
 The source code for the windows application can be found [here](https://github.com/kmatelski3/Final-Project/tree/main/ArtNet%20EXE/ArtNet). 
 
 The windows application is in C# and was made in visual studio. It is comprised of multiple files, which are too long to be shown here. 
