@@ -266,6 +266,7 @@ UDP packets are 530 bytes - 512 bytes of data with an 18 byte packet header. The
 ```
 
 Example of packet captured in wireshark:
+
 ![image](https://github.com/kmatelski3/Final-Project/assets/129022047/113ce19a-7ba1-4536-b528-8e862a36cd5c)
 
 
