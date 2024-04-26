@@ -235,6 +235,7 @@ int main() {
 }
 }
 ```
+The presets are stored in files on the Mbed, each containing UDP packets that are sent over an intranet to control the lighting instrument.
 
 ## Windows Application
 The source code for the windows application can be found [here](https://github.com/kmatelski3/Final-Project/tree/main/ArtNet%20EXE/ArtNet). 
