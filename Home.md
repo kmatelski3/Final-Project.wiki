@@ -61,7 +61,7 @@ Top Housing:
 All code used is provided in the repository. To run the C++ code on the MBED, import into and Keil studio project. Be sure to include all of the libraries used.
 
 ### Mbed Interfacing
-```
+```c++
 /* mbed Microcontroller Library
  * Copyright (c) 2019 ARM Limited
  * SPDX-License-Identifier: Apache-2.0
@@ -89,7 +89,7 @@ Endpoint broadcast;
 Serial pc(USBTX, USBRX);
 DigitalOut green(p28), yellow(p27);
 LocalFileSystem local("local");
-char readFile[16] = {'/', 'l', 'o', 'c', 'a', 'l', '/', 'a', 'r', 't', '0', '.', 't', 'x', 't', 0x00};
+char readFile[16] = {'/', 'l', 'o', 'c', 'a', 'l', '/', 'a', 'r', 't', '0', '.', 't', 'x', 't', 0x00}; //file name (Changes number char after art to change file being accessed
 char outputBuffer[530];
 DigitalIn buttons[NUM_BUTTONS] = {DigitalIn(p20), DigitalIn(p19), DigitalIn(p18), DigitalIn(p17), DigitalIn(p16), DigitalIn(p15)};
 bool prevState[NUM_BUTTONS] = {true, true, true, true, true, true};
@@ -231,6 +231,6 @@ int main() {
     return 1;
 }
 }
-```python
+```
 
 ### Windows Application
